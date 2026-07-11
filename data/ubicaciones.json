@@ -1119,6 +1119,70 @@
     "descripcion": "Puesto de control secundario."
   },
   {
+    "id": "balaj01",
+    "nombre": "Lágrimas de la Luna",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1671, 1350],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "balaj02",
+    "nombre": "Sangría del Tirano",
+    "tipo": "ciudad",
+    "faccion": "Hegemonia",
+    "coordenadas": [1957, 1346],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "balaj03",
+    "nombre": "Prahevet",
+    "tipo": "ciudad",
+    "faccion": "Hegemonia",
+    "coordenadas": [1917, 1081],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "lemedia01",
+    "nombre": "Meteóros",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1695, 843],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "lemedia02",
+    "nombre": "Nyugvet",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1946, 105],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "lemedia03",
+    "nombre": "Océano del Crepúsculo",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1851, 176],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "lemedia04",
+    "nombre": "Ziekraw",
+    "tipo": "ciudad",
+    "faccion": "Hegemonia",
+    "coordenadas": [2002, 498],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "cdln",
+    "nombre": "Ciudad de la Luna",
+    "tipo": "ciudad",
+    "faccion": "neutral",
+    "coordenadas": [2146, 949],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
     "id": "wftn",
     "nombre": "Senda de la Araña",
     "tipo": "hitos",

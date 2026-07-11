@@ -947,7 +947,7 @@
     "nombre": "Tel-Kelentia",
     "tipo": "ciudad",
     "faccion": "Hegemonia",
-    "coordenadas": [1160, 981],
+    "coordenadas": [1159, 738],
     "descripcion": "Puesto de control secundario."
   },
   {
@@ -997,6 +997,54 @@
     "faccion": "neutral",
     "coordenadas": [1621, 469],
     "descripcion": "Nungún Ungido fue dañado durante la fundación de este hito"
+  },
+  {
+    "id": "herdel07",
+    "nombre": "Sacrificio del Ungido",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1621, 469],
+    "descripcion": "Ningún Ungido fue dañado durante la fundación de este hito"
+  },
+  {
+    "id": "kele01",
+    "nombre": "Castaño de Selas",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [940, 1373],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "kele02",
+    "nombre": "Fresnel",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [848, 1393],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "kele03",
+    "nombre": "Fragas de Estellan",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [852, 1239],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "kele04",
+    "nombre": "Helodia",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [943, 1097],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "kele05",
+    "nombre": "Ciénagas de Brukkabhran",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1008, 1031],
+    "descripcion": "Puesto de control secundario."
   },
   {
     "id": "wftn",

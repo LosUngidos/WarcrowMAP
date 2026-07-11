@@ -943,6 +943,62 @@
     "descripcion": "Puesto de control secundario."
   },
   {
+    "id": "herdel01",
+    "nombre": "Tel-Kelentia",
+    "tipo": "ciudad",
+    "faccion": "Hegemonia",
+    "coordenadas": [1160, 981],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "herdel02",
+    "nombre": "Bulagna",
+    "tipo": "ciudad",
+    "faccion": "Hegemonia",
+    "coordenadas": [1154, 994],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "herdel03",
+    "nombre": "Bastión de Siervos",
+    "tipo": "ciudad",
+    "faccion": "Hegemonia",
+    "coordenadas": [1263, 1038],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "herdel04",
+    "nombre": "Valle de Belicena",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1155, 1016],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "herdel05",
+    "nombre": "Campo de los Corazones Rotos",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1257, 693],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "herdel06",
+    "nombre": "Draj Briarch",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1583, 595],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "herdel07",
+    "nombre": "Sacrificio del Ungido",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1621, 469],
+    "descripcion": "Nungún Ungido fue dañado durante la fundación de este hito"
+  },
+  {
     "id": "wftn",
     "nombre": "Senda de la Araña",
     "tipo": "hitos",

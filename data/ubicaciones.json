@@ -1047,6 +1047,78 @@
     "descripcion": "Puesto de control secundario."
   },
   {
+    "id": "szarb01",
+    "nombre": "Kremsherer",
+    "tipo": "ciudad",
+    "faccion": "Hegemonia",
+    "coordenadas": [1581, 1148],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "szarb02",
+    "nombre": "Bahía de las Arenas",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1447, 1193],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "folyk01",
+    "nombre": "Keszelharom",
+    "tipo": "ciudad",
+    "faccion": "Hegemonia",
+    "coordenadas": [1454, 894],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "folyk02",
+    "nombre": "Arkhadja",
+    "tipo": "ciudad",
+    "faccion": "Hegemonia",
+    "coordenadas": [1468, 725],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "folyk03",
+    "nombre": "Atalaya de los Días Dorados",
+    "tipo": "ciudad",
+    "faccion": "Hegemonia",
+    "coordenadas": [1712, 214],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "folyk04",
+    "nombre": "Cumbres Quebradas",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1532, 807],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "folyk05",
+    "nombre": "Río Draj-Briarch",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1596, 613],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "folyk06",
+    "nombre": "Orámlas",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1850, 711],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
+    "id": "folyk07",
+    "nombre": "Bahía de los Caballos",
+    "tipo": "hitos",
+    "faccion": "neutral",
+    "coordenadas": [1613, 388],
+    "descripcion": "Puesto de control secundario."
+  },
+  {
     "id": "wftn",
     "nombre": "Senda de la Araña",
     "tipo": "hitos",

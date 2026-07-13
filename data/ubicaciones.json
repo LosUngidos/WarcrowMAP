@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "id": "Os01",
     "nombre": "Mougas",
@@ -997,14 +997,6 @@
     "faccion": "neutral",
     "coordenadas": [1621, 469],
     "descripcion": "Nungún Ungido fue dañado durante la fundación de este hito"
-  },
-  {
-    "id": "herdel07",
-    "nombre": "Sacrificio del Ungido",
-    "tipo": "hitos",
-    "faccion": "neutral",
-    "coordenadas": [1621, 469],
-    "descripcion": "Ningún Ungido fue dañado durante la fundación de este hito"
   },
   {
     "id": "kele01",
